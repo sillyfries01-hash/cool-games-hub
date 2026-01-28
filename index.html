@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cool Games Hub</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* Top bar */
+header {
+  background: #2ecc71;
+  padding: 15px;
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Game grid */
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Game card */
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+.card h3 {
+  margin: 10px;
+  text-align: center;
+}
+
+iframe {
+  width: 100%;
+  height: 200px;
+  border: none;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #ddd;
+}
+</style>
+</head>
+
+<body>
+
+<header>🧮 Cool Games Hub</header>
+
+<div class="games">
+
+  <div class="card">
+    <h3>Run 3</h3>
+    <iframe src="https://html5.gamedistribution.com/1c8a5f43f52f4a0da7b5f43a77f71fdd/"></iframe>
+  </div>
+
+  <div class="card">
+    <h3>Fireboy & Watergirl</h3>
+    <iframe src="https://html5.gamedistribution.com/6c4b4f7d2c2a4c94a3d8e3d7a08e8a65/"></iframe>
+  </div>
+
+  <div class="card">
+    <h3>2048</h3>
+    <iframe src="https://play2048.co/"></iframe>
+  </div>
+
+  <div class="card">
+    <h3>Slope</h3>
+    <iframe src="https://html5.gamedistribution.com/rvvASMiM/"></iframe>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Cool Games Hub
+</footer>
+
+</body>
+</html>
